@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="390" viewBox="0 0 960 390"><rect width="960" height="390" fill="#102c37" rx="16"/><g font-family="monospace" font-size="18">
+<text x="30" y="40" xml:space="preserve" fill="#65e2c3">$ python main.py</text>
+<text x="30" y="71" xml:space="preserve" fill="#edf6fa"></text>
+<text x="30" y="102" xml:space="preserve" fill="#edf6fa">Python Voice Assistant  /  Text mode</text>
+<text x="30" y="133" xml:space="preserve" fill="#edf6fa">Enter help for commands or quit to exit.</text>
+<text x="30" y="164" xml:space="preserve" fill="#65e2c3">&gt; help</text>
+<text x="30" y="195" xml:space="preserve" fill="#edf6fa">Local     time | date | cpu | joke | write a note TEXT | read notes</text>
+<text x="30" y="226" xml:space="preserve" fill="#edf6fa">Desktop   screenshot | play music | word | stop listening SECONDS</text>
+<text x="30" y="257" xml:space="preserve" fill="#edf6fa">Web       search google TOPIC | search youtube TOPIC | where is PLACE</text>
+<text x="30" y="288" xml:space="preserve" fill="#edf6fa">Lookup    wikipedia TITLE | news | calculate EXPR | what is TOPIC | who is NAME</text>
+<text x="30" y="319" xml:space="preserve" fill="#edf6fa">Session   help | quit</text>
+<text x="30" y="350" xml:space="preserve" fill="#65e2c3">&gt; quit</text></g></svg>
